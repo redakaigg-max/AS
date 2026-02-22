@@ -1,0 +1,23 @@
+# Worlds (NEVER put these in git)
+world/
+world_nether/
+world_the_end/
+world*/
+
+# Generated + cache + logs
+logs/
+cache/
+libraries/
+versions/
+crash-reports/
+
+# Player/server local data
+ops.json
+whitelist.json
+usercache.json
+banned-ips.json
+banned-players.json
+*.log
+
+# Tooling
+.idx/

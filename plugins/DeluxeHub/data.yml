@@ -1,0 +1,9 @@
+chat_locked: false
+spawn:
+  ==: org.bukkit.Location
+  world: world
+  x: 1537.913976098818
+  y: 801.0
+  z: 1534.430686115087
+  pitch: -1.4999698
+  yaw: 90.450554

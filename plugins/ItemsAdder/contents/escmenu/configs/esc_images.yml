@@ -1,0 +1,9 @@
+info:
+  namespace: escmenu
+font_images:
+  esc:
+    path: "esc.png"
+    y_position: 128
+    scale_ratio: 256
+    suggest_in_command: false
+    show_in_gui: false

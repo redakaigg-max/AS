@@ -1,0 +1,115 @@
+scores:
+  hidden: true
+
+display:
+  title:
+    text:
+      # Aura pulse: red -> orange -> red (1 second steps)
+      - "&#ff1a1a&l⛧ KRATOMORTIS ⛧"
+      - "&#ff3a1a&l⛧ KRATOMORTIS ⛧"
+      - "&#ff5a00&l⛧ KRATOMORTIS ⛧"
+      - "&#ff3a1a&l⛧ KRATOMORTIS ⛧"
+      - "&#ff1a1a&l⛧ KRATOMORTIS ⛧"
+    random: false
+    interval: 20
+
+  line-1:
+    text: ["&8&m━━━━━━━━━━━━━━━━"]
+    random: false
+    interval: 200
+    score: 14
+
+  # POWER LEVEL
+  line-2:
+    text: ["&#ffbb00&l⚔ Power Level"]
+    random: false
+    interval: 100
+    score: 13
+
+  line-3:
+    text:
+      - "&f┗ &#ffdd55%vault_eco_balance%"
+    random: false
+    interval: 20
+    score: 12
+
+  # GLOBAL RANK (Leaderboard position)
+  line-4:
+    text: ["&#00bbff&l👑 Global Rank"]
+    random: false
+    interval: 100
+    score: 11
+
+  line-5:
+    text:
+      # Needs a leaderboard placeholder provider (see notes below)
+      - "&f┗ &a#%ajlb_lb_vault_eco_balance_1_alltime_position%"
+    random: false
+    interval: 40
+    score: 10
+
+  # PLAYER ID
+  line-6:
+    text: ["&#aa00ff&l✦ Worthy One"]
+    random: false
+    interval: 100
+    score: 9
+
+  line-7:
+    text:
+      - "&f┗ &r%luckperms_prefix%&f%player_name%"
+    random: false
+    interval: 40
+    score: 8
+
+  # STATUS
+  line-8:
+    text: ["&#00ffaa&l☄ Status"]
+    random: false
+    interval: 100
+    score: 7
+
+  line-9:
+    text:
+      - "&f┗ &7Ping: &a%player_ping%ms"
+    random: false
+    interval: 20
+    score: 6
+
+  # TREASURY (Coins)
+  line-10:
+    text:
+      - "&f┗ &7Treasury: &#ffdd55%vault_eco_balance%"
+    random: false
+    interval: 20
+    score: 5
+
+  # OPTIONAL: directive line (rotates)
+  line-11:
+    text:
+      - " "
+    random: false
+    interval: 200
+    score: 4
+
+  line-12:
+    text: ["&#ffbb00&l✦ Directive"]
+    random: false
+    interval: 200
+    score: 3
+
+  line-13:
+    text:
+      - "&7Prove strength. Unlock Realms."
+      - "&7Find Gate Scouts across the world."
+      - "&7Ascend… claim the Throne."
+    random: false
+    interval: 80
+    score: 2
+
+  # SERVER IP FOOTER
+  line-14:
+    text: ["&8play.kratomortis.net"]
+    random: false
+    interval: 200
+    score: 1

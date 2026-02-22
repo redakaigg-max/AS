@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+paperweight-mappings-namespace: mojang
+Class-Path: adventure-nbt-4.25.0.jar adventure-key-4.25.0.jar adventure-
+ api-4.25.0.jar examination-string-1.3.0.jar examination-api-1.3.0.jar p
+ acketevents-netty-common-2.11.2-default.jar packetevents-netty-common-2
+ .11.2.jar packetevents-api-2.11.2.jar
+

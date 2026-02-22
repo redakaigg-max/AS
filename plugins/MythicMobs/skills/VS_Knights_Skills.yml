@@ -1,0 +1,87 @@
+# For more information, check out the plugin manual or join us on Discord:
+# http://www.mythicmobs.net
+#  
+
+####BY VOXEL SPAWNS#####
+#### FREE TO USE DATA PACK ####
+#### CREDIT PROPERLY ####
+#### https://discord.gg/ufznqkT5 ####
+
+####VS_NPC_Knight#######
+
+knight_attack_trigger:
+  Skills:
+  - CancelEvent
+  - skill{s=knight_attack} @self
+
+knight_attack:
+  Cooldown: 2
+  Conditions:
+  - incombat{} true
+  - offgcd
+  - targetinlineofsight
+  Skills:
+  - Cancelevent
+  - gcd{ticks=40}
+  - state{s=attack} @self
+  - delay 10
+  - skill{s=knight_attack_sound} @self
+  - damage{amount=2} @EntitiesInRadius{r=3}  ###MODIFY MELEE DAMAGE HERE ####
+
+knight_attack_sound:
+  Cooldown: 2
+  Skills:
+   - sound{s=entity.player.attack.weak} @self
+
+knight_leap:
+  Cooldown: 8
+  Conditions:
+  - targetwithin{d=8} true
+  - targetnotwithin{d=3} true
+  - targetinlineofsight true
+  Skills:
+  - state{s=leap} @self
+  - delay 1
+  - leap{velocity=200} @target  ###MODIFY LEAP POWER/RANGE HERE ####
+  - delay 5
+  - damage{amount=2} @EntitiesInRadius{r=3}  ###MODIFY MELEE DAMAGE HERE ####
+  
+
+####VS_NPC_Longbow#######
+
+longbow_attack_trigger:
+  Skills:
+  - CancelEvent
+  - skill{s=longbow_attack} @self
+
+longbow_attack:
+  Cooldown: 2
+  Conditions:
+  - incombat{} true
+  - offgcd
+  - targetinlineofsight
+  Skills:
+  - Cancelevent
+  - gcd{ticks=40}
+  - state{s=attack} @self
+  - delay 10
+  - shoot{type=ARROW;ontick=longbow_arrow;i=1;velocity=1;damage=2} @Target  ###MODIFY ARROW DAMAGE HERE ####
+  - sound{s=entity.arrow.shoot} @self
+
+longbow_arrow:
+  Skills:
+  - effect:particles{p=reddust;c=#ffffff;a=1;hs=0;vs=0}
+
+longbow_jump:
+  Cooldown: 4
+  Conditions:
+  - targetwithin{d=3} true
+  - targetinlineofsight true
+  Skills:
+  - setAI{ai=false} @self
+  - state{s=leap} @self
+  - delay 1
+  - leap{velocity=-300} @target  ###MODIFY LEAP POWER/RANGE HERE ####
+  - sound{s=item.armor.equip_elytra} @self
+  - delay 1
+  - setAI{ai=true} @self

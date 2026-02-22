@@ -1,0 +1,41 @@
+
+###############################################
+##     Developed by Elo106 and Pashjn        ##
+##VOXEL SPAWNS https://discord.gg/BypTbqTk   ##
+###############################################
+
+VS_NPC_Dagger:
+  Id: iron_sword
+  Data: 0
+  Model: 1  ###CUSTOM MODEL DATA OF THE ITEM ####
+  Display: '&fIron Dagger'
+
+VS_NPC_Bow:
+  Id: bow
+  Data: 0
+  Model: 1  ###CUSTOM MODEL DATA OF THE ITEM ####
+  Display: '&fBow'
+
+VS_NPC_Musket:
+  Id: crossbow
+  Data: 0
+  Model: 1  ###CUSTOM MODEL DATA OF THE ITEM ####
+  Display: '&fMusket'
+
+VS_NPC_Longbow:
+  Id: bow
+  Data: 0
+  Model: 2  ###CUSTOM MODEL DATA OF THE ITEM ####
+  Display: '&fLongbow'
+
+VS_NPC_Sword:
+  Id: iron_sword
+  Data: 0
+  Model: 2  ###CUSTOM MODEL DATA OF THE ITEM ####
+  Display: '&fIron Sword'
+
+VS_NPC_Shield:
+  Id: shield
+  Data: 0
+  Model: 1  ###CUSTOM MODEL DATA OF THE ITEM ####
+  Display: '&fShield'

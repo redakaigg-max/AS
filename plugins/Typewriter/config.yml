@@ -1,0 +1,10 @@
+enabled: true
+hostname: "169.254.83.107"
+
+websocket:
+  port: 9092
+  auth: "session"
+
+panel:
+  enabled: true
+  port: 8080

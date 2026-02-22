@@ -1,0 +1,57 @@
+PAPER:
+  _iainternal:icon_left_blue: 10000
+  _iainternal:icon_right_blue: 10001
+  _iainternal:icon_search: 10002
+  _iainternal:icon_cancel: 10003
+  _iainternal:icon_arrow_chest: 10004
+  _iainternal:icon_back_orange: 10005
+  _iainternal:icon_next_orange: 10006
+  noraset:nora_helmet: 10007
+  noraset:nora_key: 10008
+  noraset:nora_wings: 10009
+PLAYER_HEAD:
+  __manually_handled:_iainternal__player_phead_0: 10000
+  __manually_handled:_iainternal__player_parm_left_3: 10001
+  __manually_handled:_iainternal__player_pbody_2: 10002
+  __manually_handled:_iainternal__player_pleg_left_1: 10003
+  __manually_handled:_iainternal__player_pleg_right_5: 10004
+  __manually_handled:_iainternal__player_parm_right_4: 10005
+  __manually_handled:_iainternal__player_dummy_0: 10006
+  __manually_handled:_iainternal__player_dummy_1: 10007
+  __manually_handled:_iainternal__player_dummy_2: 10008
+  __manually_handled:_iainternal__player_dummy_3: 10009
+  __manually_handled:_iainternal__player_dummy_4: 10010
+  __manually_handled:_iainternal__player_dummy_5: 10011
+LEATHER_CHESTPLATE:
+  noraset:norachestplate: 10000
+LEATHER_LEGGINGS:
+  noraset:noraleggings: 10000
+LEATHER_BOOTS:
+  noraset:noraboots: 10000
+IRON_AXE:
+  noraset:nora_axe: 10000
+BOW:
+  noraset:nora_bow: 10000
+CROSSBOW:
+  noraset:nora_crossbow: 10000
+SEA_LANTERN:
+  noraset:nora_chest: 10000
+  noraset:nora_chest_opening: 10001
+IRON_SWORD:
+  noraset:nora_hammer: 10000
+  noraset:nora_scythe: 10001
+  noraset:nora_spear: 10002
+  noraset:nora_trident: 10003
+  noraset:nora_staff: 10004
+  noraset:nora_greatsword: 10005
+  noraset:nora_sword: 10006
+IRON_HOE:
+  noraset:nora_hoe: 10000
+IRON_PICKAXE:
+  noraset:nora_pickaxe: 10000
+SHIELD:
+  noraset:nora_shield: 10000
+IRON_SHOVEL:
+  noraset:nora_shovel: 10000
+FISHING_ROD:
+  noraset:nora_fishing_rod: 10000

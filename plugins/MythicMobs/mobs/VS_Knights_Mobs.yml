@@ -1,0 +1,85 @@
+
+###############################################
+##     Developed by Elo106 and Pashjn        ##
+##VOXEL SPAWNS https://discord.gg/BypTbqTk   ##
+###############################################
+
+
+VS_NPC_Knight:
+  Type: IRON_GOLEM
+  Display: 'Knight'
+  Health: 20
+  Damage: 0
+  Faction: Knight
+  Despawn: False
+  Drops:
+#################
+  Options:
+    AlwaysShowName: false
+    Silent: true
+    PreventOtherDrops: true
+    MovementSpeed: 0.3
+    MaxCombatDistance: 40
+    KnockbackResistance: 0.5
+  Equipment:
+  - VS_NPC_Sword:0
+  - VS_NPC_Shield:5
+  DamageModifiers:
+  - DROWNING 0.0
+  - HOT_FLOOR 0.0
+  - FALL 0.0
+  - SUFFOCATION 0.0
+  - PROJECTILE 1.0
+  - ENTITY_ATTACK 1.0
+  AIGoalSelectors:
+  - 0 clear
+  - 1 meleeattack
+  - 2 randomstroll
+  AITargetSelectors:
+  - 0 clear
+  - 1 OtherFaction
+  - 2 Players
+  Skills:
+  - model{mid=vs_npc_shield;n=true;damagetint=true} @self ~onSpawn
+  - skill{s=knight_attack_trigger;sync=true} @self ~onAttack
+  - skill{s=knight_leap} @Self ~onTimer:60
+
+VS_NPC_Longbow:
+  Type: STRAY
+  Display: 'Archer'
+  Health: 20
+  Damage: 0
+  Faction: Knight
+  Despawn: False
+  Drops:
+#################
+  Options:
+    AlwaysShowName: false
+    Silent: true
+    PreventOtherDrops: true
+    PreventSunburn: true
+    MovementSpeed: 0.3
+    MaxCombatDistance: 40
+    KnockbackResistance: 0.5
+  Equipment:
+  - VS_NPC_Longbow:0
+  DamageModifiers:
+  - DROWNING 0.0
+  - HOT_FLOOR 0.0
+  - FALL 0.0
+  - SUFFOCATION 0.0
+  - PROJECTILE 1.0
+  - ENTITY_ATTACK 1.0
+  AIGoalSelectors:
+  - 0 clear
+  - 1 arrowattack
+#  - 1 fleeplayers
+  - 2 randomstroll
+  AITargetSelectors:
+  - 0 clear
+  - 1 OtherFaction
+  - 2 Players
+  Skills:
+  - model{mid=vs_npc_long_bow;n=true;damagetint=true} @self ~onSpawn
+  - skill{s=longbow_attack_trigger;sync=true} @self ~onShoot
+  - skill{s=longbow_jump} @Self ~onTimer:20

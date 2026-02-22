@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 103.212.144.235
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1771610691733
+  login: 1771610494370
+money: '0'
+last-account-name: woodsdurp
+logoutlocation:
+  world: c61ebf85-a4f0-4edc-8443-eda31f355bcb
+  world-name: world
+  x: 754.2776187016353
+  y: 91.0
+  z: 1373.9389153746117
+  yaw: -123.89990234375
+  pitch: 4.799971103668213
+lastlocation:
+  world: c61ebf85-a4f0-4edc-8443-eda31f355bcb
+  world-name: world
+  x: 1536.2354569944528
+  y: 807.6676444455707
+  z: 1536.787043910396
+  yaw: 87.15054321289062
+  pitch: 8.549982070922852

@@ -1,0 +1,11 @@
+{
+  "world": {
+    "world": "world",
+    "centerX": 1535.5902029195765,
+    "centerZ": 1535.5513069412098,
+    "radiusX": 1580.0,
+    "radiusZ": 1580.0,
+    "shape": "square",
+    "wrap": "none"
+  }
+}

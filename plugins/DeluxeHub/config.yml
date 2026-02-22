@@ -1,0 +1,296 @@
+#    ____       __                __  __      __       _____
+#   / __ \___  / /_  ___  _____  / / / /_  __/ /_     |__  /
+#  / / / / _ \/ / / / / |/_/ _ \/ /_/ / / / / __ \     /_ <
+# / /_/ /  __/ / /_/ />  </  __/ __  / /_/ / /_/ /   ___/ /
+#/_____/\___/_/\__,_/_/|_|\___/_/ /_/\__,_/_.___/   /____/
+#
+# KRATOMORTIS - DeluxeHub config (customized)
+# ------------------------------------------------------------
+
+check-updates: true
+
+disabled-worlds:
+  invert: false
+  worlds:
+    - world_nether
+
+anti_wdl:
+  enabled: true
+  notify_admins: true
+
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+# | SCOREBOARD                               |
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+scoreboard:
+  enabled: true
+
+  display_delay:
+    server_enter: 40
+    world_change: 20
+
+  refresh:
+    enabled: true
+    rate: 40
+
+  # Static glow-style title (DeluxeHub limitation)
+  title: "&#ff2a2a&l⛧ KRATOMORTIS ⛧"
+
+  lines:
+    - "&8&m━━━━━━━━━━━━━━━━"
+    
+    # POWER LEVEL
+    - "&#ffbb00&l⚔ Power Level"
+    - "&f┗ &#ffdd55%vault_eco_balance%"
+    
+    - "&0"
+    
+    # GLOBAL RANK
+    - "&#00bbff&l👑 Global Rank"
+    - "&f┗ &a#%ajlb_lb_vault_eco_balance_1_alltime_position%"
+    
+    - "&0"
+    
+    # PLAYER ID
+    - "&#aa00ff&l✦ Worthy One"
+    - "&f┗ &r%luckperms_prefix%&f%player%"
+    
+    - "&0"
+    
+    # STATUS
+    - "&#00ffaa&l☄ Status"
+    - "&f┗ &7Ping: &a%player_ping%ms"
+    - "&f┗ &7Treasury: &#ffdd55%vault_eco_balance%"
+    
+    - "&0"
+    
+    # DIRECTIVE (static version)
+    - "&#ffbb00&l✦ Directive"
+    - "&7Prove strength. Unlock Realms."
+    
+    - "&8play.kratomortis.net"
+
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+# | TABLIST                                  |
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+tablist:
+  enabled: false
+
+  refresh:
+    enabled: true
+    rate: 200
+
+  header:
+    - ""
+    - "&#ff2a2a&lKRATOMORTIS"
+    - "&7Where only the strong survive"
+    - ""
+
+  footer:
+    - ""
+    - "&fOnline: &a%online%&7/&f%online_max%"
+    - "&fPing: &a%player_ping%ms"
+    - "&8Realm Travel: &f/realm"
+    - ""
+
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+# | AUTO BROADCAST                           |
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+announcements:
+  enabled: true
+  delay: 120
+  required_players: 1
+
+  sound:
+    enabled: true
+    value: BLOCK_NOTE_BLOCK_PLING
+    volume: 1.0
+    pitch: 1.2
+
+  announcements:
+    tip1:
+      - "&8⛧ &#ffbb00TIP"
+      - "&7Explore the world to discover &fRealm Gates&7."
+      - "&8⛧"
+    tip2:
+      - "&8⛧ &#ff5555WARNING"
+      - "&7Strength decides who rises… and who falls."
+      - "&8⛧"
+    tip3:
+      - "&8⛧ &#00bbffINFO"
+      - "&7Use &f/realm &7to quick travel after unlocking gates."
+      - "&8⛧"
+
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+# | LAUNCHPAD                                |
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+launchpad:
+  enabled: true
+  launch_power: 3.0
+  launch_power_y: 1.0
+  top_block: STONE_PRESSURE_PLATE
+  bottom_block: REDSTONE_BLOCK
+  actions:
+    - '[SOUND] ENTITY_BAT_TAKEOFF'
+
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+# | DOUBLE JUMP                              |
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+double_jump:
+  enabled: true
+  launch_power: 1.0
+  launch_power_y: 0.9
+  cooldown: 3
+  actions:
+    - '[SOUND] ENTITY_BAT_TAKEOFF'
+
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+# | CHAT MANAGEMENT                          |
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+command_block:
+  enabled: true
+  blocked_commands:
+    - /pl
+    - /plugins
+    - /?
+    - /bukkit:?
+    - /bukkit:plugins
+    - /bukkit:pl
+    - /bukkit:help
+    - /ver
+    - /version
+    - /bukkit:version
+    - /bukkit:ver
+    - /about
+    - /icanhasbukkit
+    - /help:help
+    - /minecraft:help
+
+anti_swear:
+  enabled: true
+  blocked_words:
+    - fuck
+    - shit
+    - bitch
+
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+# | WORLD EVENT SETTINGS                     |
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+world_settings:
+  # Player
+  disable_hunger_loss: true
+  disable_fall_damage: true
+  disable_player_pvp: true
+  disable_void_death: true
+  disable_fire_damage: true
+  disable_drowning: true
+  disable_off_hand_swap: true
+
+  # Misc
+  disable_weather_change: true
+  disable_death_message: true
+  disable_mob_spawning: true
+
+  # Item entities
+  disable_item_drop: true
+  disable_item_pickup: true
+
+  # Blocks
+  disable_block_break: true
+  disable_block_place: true
+  disable_block_interact: true
+  disable_block_burn: true
+  disable_block_fire_spread: true
+  disable_block_leaf_decay: true
+
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+# | PLAYER JOIN EVENT                        |
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+join_leave_messages:
+  enabled: true
+  join_message: "&8⛧ &a%player% &7entered the Realm"
+  quit_message: "&8⛧ &c%player% &7left the Realm"
+
+# Actions executed upon join
+join_events:
+  - "[TITLE] &#ff2a2a&lKRATOMORTIS;&7Welcome, &f%player%;10;60;10"
+  - "[ACTIONBAR] &7Prove your strength. Claim the Throne."
+  - "[SOUND] ENTITY_PLAYER_LEVELUP"
+  - "[GAMEMODE] adventure"
+  - "[EFFECT] SPEED;1"
+
+join_settings:
+  spawn_join: true
+  heal: true
+  extinguish: true
+  clear_inventory: false
+
+  firework:
+    enabled: true
+    first_join_only: true
+    type: BALL_LARGE
+    power: 1
+    flicker: true
+    trail: true
+    colors:
+      - AQUA
+      - RED
+      - TEAL
+      - WHITE
+
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+# | CUSTOM JOIN ITEMS                        |
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+custom_join_items:
+  enabled: true
+  disable_inventory_movement: true
+
+  items:
+    infobook:
+      material: BOOK
+      amount: 1
+      slot: 0
+      display_name: "&#ffbb00&l⛧ Realm Codex"
+      lore:
+        - "&7Right-click to learn the laws of &cKratomortis&7."
+      actions:
+        - "[MESSAGE] &0"
+        - "[MESSAGE] &#ff2a2a&lKRATOMORTIS &8⛧ &7Realm Codex"
+        - "[MESSAGE] &7Only the strong survive. The Throne awaits."
+        - "[MESSAGE] &0"
+        - "[MESSAGE] &#00bbff&lQuick Commands"
+        - "[MESSAGE] &8• &f/realm &7- Realm travel"
+        - "[MESSAGE] &8• &f/profile &7- Your progress"
+        - "[MESSAGE] &0"
+
+    server_selector:
+      material: NETHER_STAR
+      amount: 1
+      slot: 4
+      display_name: "&#00bbff&l⌬ Realm Travel"
+      lore:
+        - "&7Right-click to access Realms and Trials."
+      actions:
+        - "[MENU] serverselector"
+
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+# | PLAYER HIDER                             |
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+player_hider:
+  enabled: true
+  slot: 8
+  disable_inventory_movement: true
+  cooldown: 3
+
+  not_hidden:
+    material: LIME_DYE
+    amount: 1
+    display_name: "&8⛧ &aPlayers Visible &7(Right-Click)"
+    lore:
+      - "&7Click to hide all players in the lobby."
+
+  hidden:
+    material: GRAY_DYE
+    amount: 1
+    display_name: "&8⛧ &cPlayers Hidden &7(Right-Click)"
+    lore:
+      - "&7Click to show all players in the lobby."

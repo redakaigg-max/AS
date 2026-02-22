@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.93.115.66
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1771739004157
+  login: 1771738763846
+money: '0'
+last-account-name: Anshkillgame
+logoutlocation:
+  world: c61ebf85-a4f0-4edc-8443-eda31f355bcb
+  world-name: world
+  x: 1539.6385584784975
+  y: 801.0
+  z: 1537.235990280898
+  yaw: 6.450657367706299
+  pitch: 20.250003814697266
+lastlocation:
+  world: c61ebf85-a4f0-4edc-8443-eda31f355bcb
+  world-name: world
+  x: 1274.5
+  y: 964.3687014546509
+  z: 1892.5
+  yaw: -104.99887084960938
+  pitch: 90.0
