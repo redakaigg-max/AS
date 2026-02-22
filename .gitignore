@@ -1,23 +1,40 @@
-# Worlds (NEVER put these in git)
+# ---- NEVER COMMIT WORLDS ----
 world/
 world_nether/
 world_the_end/
+world_the_end/
 world*/
+worlds/
 
-# Generated + cache + logs
+# ---- Server runtime junk ----
 logs/
 cache/
 libraries/
 versions/
 crash-reports/
+usercache.json
+version_history.json
 
-# Player/server local data
+# ---- Sensitive / local ----
 ops.json
 whitelist.json
-usercache.json
-banned-ips.json
 banned-players.json
-*.log
+banned-ips.json
 
-# Tooling
-.idx/
+# ---- JARs + binaries (don’t version) ----
+server.jar
+paper*.jar
+*.jar
+playit-linux-amd64
+
+# ---- Plugin extracted folders (THIS is what blew your repo) ----
+plugins/*/
+# BUT keep plugin configs:
+!plugins/*/config.yml
+!plugins/*/configs/
+!plugins/*/config/
+!plugins/*/data/
+!plugins/*/*.yml
+!plugins/*/*.json
+!plugins/*/*.toml
+!plugins/*/*.conf
